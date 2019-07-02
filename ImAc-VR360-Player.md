@@ -3,7 +3,7 @@
 
 <br>
 
-### <a name="open-menu"></a>How to Open the menu
+### <a id="open-menu"></a>How to Open the menu
 In order to open the menu the user has several options:
 * Voice control (Command??)
 * Keybinding (pressing M)
