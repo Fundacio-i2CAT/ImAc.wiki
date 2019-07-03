@@ -1,9 +1,9 @@
 ## ImAc Wiki
-#### [Home](https://github.com/ua-i2cat/ImAc/wiki)
-#### [Player](https://github.com/ua-i2cat/ImAc/wiki/ImAc-VR360-Player)
+### [Home](https://github.com/ua-i2cat/ImAc/wiki)
+### [Player](https://github.com/ua-i2cat/ImAc/wiki/ImAc-VR360-Player)
 * [How to open menu](ImAc-VR360-Player#open-menu)
-#### [Portal](https://github.com/ua-i2cat/ImAc/wiki/ImAc-Content-Portal)
-#### [Accessibility Services](https://github.com/ua-i2cat/ImAc/wiki/Accessibility-Services)
+### [Portal](https://github.com/ua-i2cat/ImAc/wiki/ImAc-Content-Portal)
+### [Accessibility Services](https://github.com/ua-i2cat/ImAc/wiki/Accessibility-Services)
 * [Subtitles](https://github.com/ua-i2cat/ImAc/wiki/Subtitles)
 * [Sign Language](https://github.com/ua-i2cat/ImAc/wiki/Sign-Language)
 * [Audio Description](https://github.com/ua-i2cat/ImAc/wiki/Audio-Description)
