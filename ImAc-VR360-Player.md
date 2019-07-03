@@ -15,10 +15,10 @@ After selecting the content to watch and pressed the play button the ImAc player
 <br>
 <p> 
   <span>
-    <img height="225px" width="400px" src="https://github.com/ua-i2cat/ImAc/blob/master/player/img/banner_menu/en_72pp.png"/>
+    <img height="180px" width="320px" src="https://github.com/ua-i2cat/ImAc/blob/master/player/img/banner_menu/en_72pp.png"/>
   </span>&nbsp;
   <span>    
-    <img height="225px" width="400px" src="https://github.com/ua-i2cat/ImAc/wiki/media-files/video/open_menu.gif"/>
+    <img height="180px" width="320px" src="https://github.com/ua-i2cat/ImAc/wiki/media-files/video/open_menu.gif"/>
   </span>
 </p>
 <br>
